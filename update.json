@@ -1,0 +1,37 @@
+{
+    "build": 1,
+    "version": "2.0.2 Phoenix (Build 1)",
+    "title": "First release",
+    "date": "2026-12-16",
+    "fixes": [
+        "Mob skins and chest textures are sharp again instead of blurry",
+        "Clouds use Minecraft's own shading, look solid, and turn dark at night instead of fading away"
+    ],
+    "adds": [
+        "An installer: pick where Phoenix and your projects go, and it downloads Phoenix from GitHub, adds shortcuts, and can be removed from Settings > Apps",
+        "Shader packs on the timeline: Iris, Oculus and OptiFine packs, with the most popular ones from Modrinth a click away",
+        "Minecraft 26.3 blocks and items: pale oak and poplar woods, copper doors, bulbs, lanterns and chests, the pale garden, resin, tuff, cinnabar, sulfur, wool and concrete stairs, and more",
+        "Minecraft 26.3 mobs: armadillo, breeze, creaking, happy ghast, copper golem, nautilus, sulfur cube, bogged and parched, cold and warm cows, pigs and chickens, and every wolf breed",
+        "Import Blockbench models: File > Import Blockbench model, or Import from Blockbench on the workbench's Model page. Groups become parts you can pose",
+        "Browse blocks and items like Minecraft's creative inventory, with its tabs and a picture of each one",
+        "Search forgives typos (\"lantren\" finds lanterns), and smart search finds related things (\"hay\" finds the hay bale, \"lamp\" finds lanterns)",
+        "Minecraft block grid: hold Q while dragging to snap objects from block to block",
+        "Copy and paste objects with Ctrl+C and Ctrl+V",
+        "A fresh, modern look, and a dark mode button in the top right corner",
+        "Esc closes popups and menus, and Enter presses a popup's main button",
+        "Right-click menus work with the arrow keys and Enter, and Up and Down select the timeline above or below",
+        "A new start screen: search your projects, open them with the keyboard, What's new and tips",
+        "Update available button: updates straight from GitHub",
+        "No trial: Phoenix starts in Advanced mode, exports have no watermark, and custom render settings are open to everyone",
+        "Runs on OpenGL instead of DirectX, which is what lets it run shader packs"
+    ],
+    "page": "https://github.com/BalloonKoala/Mine-imator-Phoenix/releases/tag/build-1",
+    "windows": {
+        "url": "https://github.com/BalloonKoala/Mine-imator-Phoenix/releases/download/build-1/Mine-imator-Phoenix-build-1-update.zip",
+        "sha256": "330bc7c280b1155c627c9e7d6b132d772e35b4a074b6355efb06c097726d7ceb"
+    },
+    "installer": {
+        "url": "https://github.com/BalloonKoala/Mine-imator-Phoenix/releases/download/build-1/Mine-imator-Phoenix-Setup.exe",
+        "sha256": "b2e4904a38f59e7925dd6038ad342cccb1aa98dee0724bc0958d79659955030e"
+    }
+}
