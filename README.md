@@ -1,36 +1,62 @@
 <p align="center">
-  <img src="https://mineimator-phoenix.up.railway.app/readme/banner.png" alt="Mine-imator Phoenix: the Reborn Update" width="1000"/>
+  <a href="https://mineimator-phoenix.up.railway.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://mineimator-phoenix.up.railway.app/readme/hero-dark.webp">
+      <img src="https://mineimator-phoenix.up.railway.app/readme/hero-light.webp" alt="Mine-imator Phoenix: the Reborn Update" width="880">
+    </picture>
+  </a>
+</p>
+
+<h3 align="center">The 3D movie maker based on Minecraft, brought back to life.</h3>
+
+<p align="center">
+  The Mine-imator you know, same layout and all, now with shader packs, the newest Minecraft blocks and mobs,<br>
+  a fresh look, and updates that arrive by themselves.
 </p>
 
 <p align="center">
-  <b>The 3D movie maker based on Minecraft, rising from the ashes.</b><br/>
-  Same Mine-imator you know, same look and layout, brought back to life with fixes and quality-of-life updates.<br/>
-  And it updates itself straight from GitHub.
+  <a href="https://github.com/BalloonKoala/Mine-imator-Phoenix/releases/latest/download/Mine-imator-Phoenix-Setup.exe"><img src="https://mineimator-phoenix.up.railway.app/readme/btn-download.webp" alt="Download for Windows 10 and 11, free" width="330"></a>
 </p>
 
 <p align="center">
-  <a href="https://mineimator-phoenix.up.railway.app"><img src="https://mineimator-phoenix.up.railway.app/readme/website-button.png" alt="Open the Mine-imator Phoenix website" width="380"/></a>
+  <a href="https://mineimator-phoenix.up.railway.app"><img src="https://mineimator-phoenix.up.railway.app/readme/btn-website.webp" alt="Website" height="58"></a>
+  <a href="https://mineimator-phoenix.up.railway.app/guide"><img src="https://mineimator-phoenix.up.railway.app/readme/btn-guide.webp" alt="Guide" height="58"></a>
+  <a href="#whats-new"><img src="https://mineimator-phoenix.up.railway.app/readme/btn-whatsnew.webp" alt="What's new" height="58"></a>
+  <a href="https://mineimator-phoenix.up.railway.app/guide/report-a-bug"><img src="https://mineimator-phoenix.up.railway.app/readme/btn-bug.webp" alt="Report a bug" height="58"></a>
 </p>
+
+<p align="center"><sub>Free, no account, nothing locked · Windows 10 and 11, 64-bit · An unofficial continuation of <a href="https://www.mineimator.com">Mine-imator</a></sub></p>
 
 <p align="center">
-  <a href="../../releases/latest/download/Mine-imator-Phoenix-Setup.exe"><b>⬇️ Download the installer</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://mineimator-phoenix.up.railway.app"><b>🌐 Website &amp; guide</b></a>
-  &nbsp;·&nbsp;
-  <a href="#-whats-new"><b>✨ What's new</b></a>
-  &nbsp;·&nbsp;
-  <a href="#-how-updates-work"><b>🔄 How updates work</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://mineimator-phoenix.up.railway.app/guide/report-a-bug"><b>🐞 Report a bug</b></a>
+  <img src="https://mineimator-phoenix.up.railway.app/readme/editor.webp" alt="Phoenix in dark mode: the new mobs from Minecraft 26.3 in the editor, with the copper golem selected and keyframes on the timeline" width="924">
 </p>
+
+## What's in Phoenix
+
+[Mine-imator](https://www.mineimator.com) is a 3D movie maker based on Minecraft, with over 10 million downloads since 2012. Phoenix picks up from version 2.0.2 and keeps improving it in small, careful steps.
 
 <p align="center">
-  <img src="https://mineimator-phoenix.up.railway.app/readme/editor.png" alt="Phoenix in dark mode: the new mobs from Minecraft 26.3 in the editor, with the copper golem selected and keyframes on the timeline" width="900"/>
+  <a href="https://mineimator-phoenix.up.railway.app/guide/shader-packs"><img src="https://mineimator-phoenix.up.railway.app/readme/card-shaders.webp" alt="Shader packs on the timeline: Iris, Oculus and OptiFine packs, with the most popular ones on Modrinth a click away" width="49%"></a>
+  <a href="https://mineimator-phoenix.up.railway.app/guide/minecraft-blocks"><img src="https://mineimator-phoenix.up.railway.app/readme/card-mobs.webp" alt="Minecraft 26.3 mobs: the happy ghast, copper golem, creaking, breeze, armadillo, nautilus and more" width="49%"></a>
+  <a href="https://mineimator-phoenix.up.railway.app/guide/minecraft-blocks"><img src="https://mineimator-phoenix.up.railway.app/readme/card-blocks.webp" alt="Minecraft 26.3 blocks: pale oak, copper doors and bulbs, resin, tuff, wool stairs, and every block up to 26.3" width="49%"></a>
+  <a href="https://mineimator-phoenix.up.railway.app/guide/workbench"><img src="https://mineimator-phoenix.up.railway.app/readme/card-browse.webp" alt="Browse like the creative inventory: Minecraft's creative tabs, with a picture of every block and item" width="49%"></a>
+  <a href="https://mineimator-phoenix.up.railway.app/guide/workbench"><img src="https://mineimator-phoenix.up.railway.app/readme/card-search.webp" alt="Search that forgives typos: lantren finds lanterns, and lamp brings up the redstone lamp too" width="49%"></a>
+  <a href="https://mineimator-phoenix.up.railway.app/guide/block-grid"><img src="https://mineimator-phoenix.up.railway.app/readme/card-grid.webp" alt="Block grid, copy and paste: hold Q to snap objects block by block, and a pasted copy lands right next to the original" width="49%"></a>
+  <a href="https://mineimator-phoenix.up.railway.app/guide/install"><img src="https://mineimator-phoenix.up.railway.app/readme/card-install.webp" alt="Installs and updates itself: a small installer, then new builds arrive with one click, straight from GitHub" width="49%"></a>
+  <a href="https://mineimator-phoenix.up.railway.app/guide/look-and-dark-mode"><img src="https://mineimator-phoenix.up.railway.app/readme/card-look.webp" alt="A fresh look, and dark mode: rounder, calmer, same layout, and the moon button switches to dark mode" width="49%"></a>
 </p>
 
-## 🎬 What is this?
+**And also:**
 
-[Mine-imator](https://www.mineimator.com) is a 3D movie maker based on the sandbox game Minecraft, with over 10 million downloads since 2012. **Mine-imator Phoenix** brings it back to life. It picks up from version 2.0.2 and keeps improving it in small, careful steps:
+- **Blockbench models.** Import a `.bbmodel` file and pose its groups like any other model.
+- **Easier with the keyboard.** <kbd>Esc</kbd> closes popups and menus, <kbd>Enter</kbd> presses the main button, and the arrow keys work in menus and the timeline.
+- **Clouds like in the game.** Minecraft's own shading, solid-looking, and dark at night instead of fading away.
+- **Shows what changed.** After an update, a <b>What's new</b> window lists what the new build fixes and adds.
+- **Nothing locked.** No trial and no upgrade key: Advanced mode, custom render settings and exports without a watermark, for everyone.
+
+<details>
+<summary><b>Everything in detail</b></summary>
+<br>
 
 - **A fresh, modern look.** Same layout you know, with a cleaner finish: rounded buttons, fields, menus and popups, project cards with framed thumbnails, pill-shaped switches and scrollbars, and calmer colors in both light and dark mode.
 - **Dark mode in one click.** The moon button in the top right corner (on the start screen and in the editor) switches to dark mode, and turns into a sun to switch back. Your choice is remembered.
@@ -50,20 +76,17 @@
 - **Installs like any other program.** One small installer asks where to put Phoenix and where your projects should go, downloads it from GitHub, and adds it to the desktop and Start menu. It shows up in **Settings › Apps**, so removing it is as easy as installing it, and your projects are always kept.
 - **Free, with nothing locked.** There is no trial and no upgrade key. Phoenix starts in Advanced mode, custom render settings are open to everyone, and exports have no watermark.
 
-## 📸 Screenshots
+</details>
 
-<table>
-  <tr>
-    <td width="50%"><img src="https://mineimator-phoenix.up.railway.app/readme/start.png" alt="The start screen in dark mode, with recent projects as cards"/></td>
-    <td width="50%"><img src="https://mineimator-phoenix.up.railway.app/readme/blocks.png" alt="The Browse blocks window, laid out like the creative inventory"/></td>
-  </tr>
-  <tr>
-    <td align="center">The start screen, with your recent projects as cards</td>
-    <td align="center"><b>Browse blocks</b>, laid out like Minecraft's creative inventory</td>
-  </tr>
-</table>
+## Made with Mine-imator
 
-## ⬇️ Download
+<p align="center">
+  <a href="https://mineimator-phoenix.up.railway.app/credits"><img src="https://mineimator-phoenix.up.railway.app/readme/gallery.webp" alt="Three renders made with Mine-imator: Sunset by mbanders, Dolphin's grace by Jossamations, and Trails and tales by Nimi" width="880"></a>
+</p>
+
+<p align="center"><sub>Art by the Mine-imator community. More of it, and every artist, on the <a href="https://mineimator-phoenix.up.railway.app/credits">website's credits page</a>.</sub></p>
+
+## Download
 
 1. Download **[Mine-imator-Phoenix-Setup.exe](../../releases/latest/download/Mine-imator-Phoenix-Setup.exe)** (it's also on the [latest release](../../releases/latest) page).
 2. Run it. Pick where to install Phoenix and where your projects should go, then click **Install**. It downloads the program from this repository's releases page and checks it against the SHA-256 checksum in [`update.json`](update.json).
@@ -71,13 +94,11 @@
 
 Windows 10 or 11, 64-bit. The installer sets Phoenix up for you only, in your own user folder, so it never asks for administrator rights. Windows may say it "protected your PC" the first time, because the installer isn't signed with a paid certificate: click **More info**, then **Run anyway**.
 
-To remove Phoenix, use **Settings › Apps** like any other program. Your projects stay where they are.
-
-After this you never need to come back here to update. The other file on each release, `…-update.zip`, is the package the installer and the in-app updater download. You don't need it yourself.
+To remove Phoenix, use **Settings › Apps** like any other program. Your projects stay where they are. After this you never need to come back here to update.
 
 New to Mine-imator, or stuck? The [Phoenix Guide](https://mineimator-phoenix.up.railway.app/guide) explains everything, from your first animation to shader packs.
 
-## ✨ What's new
+## What's new
 
 Newest first. This list is updated automatically with every release.
 
@@ -113,11 +134,13 @@ Based on Mine-imator 2.0.2 by David Andrei and the Mine-imator team.
 
 <!-- WHATSNEW:END -->
 
-## 🔄 How updates work
+## How updates work
 
 > **Short version:** the app reads one small file from this GitHub repository every 15 seconds. That's it. There is no server of our own, no account, and no tracking, and nothing is installed until you click **Update**.
 
-Here is every step:
+<details>
+<summary><b>Every step, from check to install</b></summary>
+<br>
 
 1. **Check.** Every 15 seconds, Mine-imator downloads [`update.json`](update.json) from this repository through `raw.githubusercontent.com`, GitHub's own file host. The request carries nothing about you: no ID, no version number, no system info, only the file's address.
 2. **Compare.** If `update.json` lists a higher build number than the app has, an **Update available** button appears on the start screen, the page with your recent projects.
@@ -132,7 +155,13 @@ Here is every step:
 
 **Don't want it?** Turn it off in **Settings › Program › Check GitHub for updates**. You can still download new versions from the [Releases](../../releases) page yourself.
 
-### Every connection the app makes
+The other file on each release, `…-update.zip`, is the package the installer and the in-app updater download. You don't need it yourself.
+
+</details>
+
+<details>
+<summary><b>Every connection the app makes</b></summary>
+<br>
 
 The installer and the updater only ever talk to GitHub. The shader pack browser talks only to Modrinth, and only while you have a shader clip open. A few older features from the original Mine-imator also go online, and they are listed here too so nothing is hidden. Every request says it comes from `Mine-imator-Phoenix` and nothing more.
 
@@ -153,10 +182,12 @@ The installer and the updater only ever talk to GitHub. The shader pack browser 
 | When you download a player skin *(original)* | `www.mineimator.com/skin?username=…` | Get the skin |
 | When a world you import has custom player heads *(original)* | The address saved in the world, usually Mojang's `textures.minecraft.net` | Get the head textures |
 
-## ❤️ Credits
+</details>
+
+## Credits
 
 Mine-imator was created by David Andrei ([stuffbydavid](https://github.com/stuffbydavid)) together with the Mine-imator team and community. All credit for the program goes to them. Get the official version at [mineimator.com](https://www.mineimator.com).
 
-Smart search uses a word table made from [potion-base-8M](https://huggingface.co/minishlab/potion-base-8M) by Minish Lab, under the MIT License (see `Data/Search/LICENSE.txt`).
+Smart search uses a word table made from [potion-base-8M](https://huggingface.co/minishlab/potion-base-8M) by Minish Lab, under the MIT License (see `Data/Search/LICENSE.txt`). The art above is by the Mine-imator community, credited on the [website](https://mineimator-phoenix.up.railway.app/credits).
 
 **Mine-imator Phoenix is an unofficial continuation.** It is not made, endorsed or supported by the Mine-imator team, Mojang or Microsoft. Minecraft is a trademark of Mojang Synergies AB.
