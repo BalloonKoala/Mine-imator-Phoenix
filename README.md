@@ -1,9 +1,15 @@
-<h1 align="center">🔥 Mine-imator Phoenix</h1>
+<p align="center">
+  <img src="https://mineimator-phoenix.up.railway.app/readme/banner.png" alt="Mine-imator Phoenix: the Reborn Update" width="1000"/>
+</p>
 
 <p align="center">
   <b>The 3D movie maker based on Minecraft, rising from the ashes.</b><br/>
   Same Mine-imator you know, same look and layout, brought back to life with fixes and quality-of-life updates.<br/>
   And it updates itself straight from GitHub.
+</p>
+
+<p align="center">
+  <a href="https://mineimator-phoenix.up.railway.app"><img src="https://mineimator-phoenix.up.railway.app/readme/website-button.png" alt="Open the Mine-imator Phoenix website" width="380"/></a>
 </p>
 
 <p align="center">
@@ -19,10 +25,7 @@
 </p>
 
 <p align="center">
-  <img src="https://www.mineimatorforums.com/uploads/monthly_2021_08/image.png.4699187f1f02be8222a5bf5100c1738f.png" width=800/>
-  <br/>
-  <br/>
-  <img src="https://www.mineimatorforums.com/uploads/monthly_2023_03/336815532_programview.png.9212aa1f6d1bed63411408aa5e905ce0.png" width=800/>
+  <img src="https://mineimator-phoenix.up.railway.app/readme/editor.png" alt="Phoenix in dark mode: the new mobs from Minecraft 26.3 in the editor, with the copper golem selected and keyframes on the timeline" width="900"/>
 </p>
 
 ## 🎬 What is this?
@@ -46,6 +49,19 @@
 - **Search that forgives typos.** Searching for "lantren" finds lanterns and "dimond" finds diamond. Smart search also finds things that mean something close: "hay" brings up the hay bale, "lamp" the redstone lamp and lanterns, "rock" stone. It's a small word table (about 8 MB) that ships with the app and runs on your PC, so it never goes online. The other search boxes in the app forgive typos too when nothing matches exactly.
 - **Installs like any other program.** One small installer asks where to put Phoenix and where your projects should go, downloads it from GitHub, and adds it to the desktop and Start menu. It shows up in **Settings › Apps**, so removing it is as easy as installing it, and your projects are always kept.
 - **Free, with nothing locked.** There is no trial and no upgrade key. Phoenix starts in Advanced mode, custom render settings are open to everyone, and exports have no watermark.
+
+## 📸 Screenshots
+
+<table>
+  <tr>
+    <td width="50%"><img src="https://mineimator-phoenix.up.railway.app/readme/start.png" alt="The start screen in dark mode, with recent projects as cards"/></td>
+    <td width="50%"><img src="https://mineimator-phoenix.up.railway.app/readme/blocks.png" alt="The Browse blocks window, laid out like the creative inventory"/></td>
+  </tr>
+  <tr>
+    <td align="center">The start screen, with your recent projects as cards</td>
+    <td align="center"><b>Browse blocks</b>, laid out like Minecraft's creative inventory</td>
+  </tr>
+</table>
 
 ## ⬇️ Download
 
