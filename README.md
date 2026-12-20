@@ -33,21 +33,23 @@
 
 ## What's in Phoenix
 
-[Mine-imator](https://www.mineimator.com) is a 3D movie maker based on Minecraft, with over 10 million downloads since 2012. Phoenix picks up from version 2.0.2 and keeps improving it in small, careful steps.
+[Mine-imator](https://www.mineimator.com) is a 3D movie maker based on Minecraft, with over 10 million downloads since 2012. Phoenix is built on Mine-imator 2.1, the anniversary update, and keeps improving it in small, careful steps. Everything 2.1 brings is here: the build tool, schematics, the Quick, Standard and Realistic renderers, Minecraft 26.4 and the new workbench.
 
 <p align="center">
   <a href="https://mineimator-phoenix.up.railway.app/guide/shader-packs"><img src="https://mineimator-phoenix.up.railway.app/readme/card-shaders.webp" alt="Shader packs on the timeline: Iris, Oculus and OptiFine packs, with the most popular ones on Modrinth a click away" width="49%"></a>
-  <a href="https://mineimator-phoenix.up.railway.app/guide/minecraft-blocks"><img src="https://mineimator-phoenix.up.railway.app/readme/card-mobs.webp" alt="Minecraft 26.3 mobs: the happy ghast, copper golem, creaking, breeze, armadillo, nautilus and more" width="49%"></a>
-  <a href="https://mineimator-phoenix.up.railway.app/guide/minecraft-blocks"><img src="https://mineimator-phoenix.up.railway.app/readme/card-blocks.webp" alt="Minecraft 26.3 blocks: pale oak, copper doors and bulbs, resin, tuff, wool stairs, and every block up to 26.3" width="49%"></a>
+  <a href="https://mineimator-phoenix.up.railway.app/guide/minecraft-blocks"><img src="https://mineimator-phoenix.up.railway.app/readme/card-mobs.webp" alt="Minecraft mobs up to 26.4: the happy ghast, copper golem, creaking, breeze, armadillo, nautilus and more" width="49%"></a>
+  <a href="https://mineimator-phoenix.up.railway.app/guide/minecraft-blocks"><img src="https://mineimator-phoenix.up.railway.app/readme/card-blocks.webp" alt="Minecraft 26.4 blocks: pale oak, copper bulbs, resin, snow bricks, icicles, and every block up to 26.4" width="49%"></a>
   <a href="https://mineimator-phoenix.up.railway.app/guide/workbench"><img src="https://mineimator-phoenix.up.railway.app/readme/card-browse.webp" alt="Browse like the creative inventory: Minecraft's creative tabs, with a picture of every block and item" width="49%"></a>
   <a href="https://mineimator-phoenix.up.railway.app/guide/workbench"><img src="https://mineimator-phoenix.up.railway.app/readme/card-search.webp" alt="Search that forgives typos: lantren finds lanterns, and lamp brings up the redstone lamp too" width="49%"></a>
-  <a href="https://mineimator-phoenix.up.railway.app/guide/block-grid"><img src="https://mineimator-phoenix.up.railway.app/readme/card-grid.webp" alt="Block grid, copy and paste: hold Q to snap objects block by block, and a pasted copy lands right next to the original" width="49%"></a>
+  <a href="https://mineimator-phoenix.up.railway.app/guide/block-grid"><img src="https://mineimator-phoenix.up.railway.app/readme/card-grid.webp" alt="Block grid, copy and paste: hold K to snap objects block by block, and a pasted copy lands right next to the original" width="49%"></a>
   <a href="https://mineimator-phoenix.up.railway.app/guide/install"><img src="https://mineimator-phoenix.up.railway.app/readme/card-install.webp" alt="Installs and updates itself: a small installer, then new builds arrive with one click, straight from GitHub" width="49%"></a>
   <a href="https://mineimator-phoenix.up.railway.app/guide/look-and-dark-mode"><img src="https://mineimator-phoenix.up.railway.app/readme/card-look.webp" alt="A fresh look, and dark mode: rounder, calmer, same layout, and the moon button switches to dark mode" width="49%"></a>
 </p>
 
 **And also:**
 
+- **Everything from Mine-imator 2.1.** Place blocks one by one with the build tool (<kbd>B</kbd>), open schematics, pick the Quick, Standard or Realistic renderer, and add camera effects from the new workbench (<kbd>Tab</kbd>).
+- **Camera effects as clips.** Drag an effect to where it should show on the timeline, and stack different effects at once.
 - **Blockbench models.** Import a `.bbmodel` file and pose its groups like any other model.
 - **Easier with the keyboard.** <kbd>Esc</kbd> closes popups and menus, <kbd>Enter</kbd> presses the main button, and the arrow keys work in menus and the timeline.
 - **Clouds like in the game.** Minecraft's own shading, solid-looking, and dark at night instead of fading away.
@@ -65,11 +67,13 @@
 - **Shows what changed.** After an update, a <b>What's new</b> window lists what the new build fixes and adds, once. You can open it again from the start screen or <b>Help › What's new</b>.
 - **Updates itself.** When a new build is out, an **Update available** button shows up on the start screen. One click and you're on the latest version, no website needed.
 - **Shader packs on the timeline.** Pick **Shaders** in the add menu to get a 3 second shader clip at the marker. Drag its ends to make it longer or shorter, and stack clips on different rows: where clips overlap, the top one is used. Scrub the timeline and the viewport switches between shaders and no shaders as you go. Select the row and its properties list your installed packs and the 50 most popular on [Modrinth](https://modrinth.com/shaders), in the same searchable list Mine-imator uses for models and blocks. Click one to put it on the clip (packs you don't have yet are downloaded in the app), or upload a `.zip` of your own. The pack's settings appear below it, with each of its screens as a collapsible group. Iris, Oculus and OptiFine packs work (they all use the same OpenGL format). Each clip has a **Renderer** choice: **Auto** picks what the pack was made for, and you can override it for packs you upload. Vanilla "core shader" packs (Blaze3D) are recognized but can't run yet, and Phoenix says so. Phoenix tells packs the ground is at Minecraft's usual height, so their clouds, fog and sky sit where they would in the game.
-- **Minecraft block grid.** Hold <kbd>Q</kbd> while dragging an object (blocks, items, characters) and it snaps from block to block, lined up with Minecraft's grid and the ground tiles. Tap <kbd>Q</kbd> to keep grid snapping on, and tap it again to turn it off. While it's on, a grid shows under the selected object, and new objects you place snap too.
+- **Camera effects as clips.** Camera effects go on the timeline as clips, like shader clips. Drag a clip to where the effect should show and stretch its edges, and it is off everywhere else. Effects stack, so bloom, a vignette and camera shake can all be on at once; where clips of the same effect overlap, the higher row wins. A clip that ends where the next one starts blends its settings into the next, for fades and focus pulls. Effects in older projects get clips that cover the whole animation, so they look the same.
+- **Minecraft block grid.** Hold <kbd>K</kbd> while dragging an object (blocks, items, characters) and it snaps from block to block, lined up with Minecraft's grid and the ground tiles. Tap <kbd>K</kbd> to keep grid snapping on, and tap it again to turn it off. While it's on, a grid shows under the selected object, and new objects you place snap too.
 - **Copy and paste objects.** With no keyframes selected, <kbd>Ctrl</kbd>+<kbd>C</kbd> copies the selected objects and <kbd>Ctrl</kbd>+<kbd>V</kbd> pastes them. With grid snapping on, the copy (and <kbd>Ctrl</kbd>+<kbd>D</kbd> duplicates) lands on the block right next to the original, on the side facing you, like placing a block in Minecraft. Paste again and the next one goes one further.
 - **Clouds like in the game.** Clouds use Minecraft's own shading (brightest on top, darkest underneath), stay solid-looking instead of showing their back faces through each other, and turn dark at night instead of fading away.
 - **Runs on OpenGL.** Phoenix now draws with OpenGL instead of DirectX, which is what lets it run Minecraft shader packs.
-- **Newer Minecraft blocks and mobs.** Blocks, items and mobs go up to Minecraft 26.3: pale oak and poplar woods, copper doors, trapdoors, bulbs, grates, lanterns, chains, bars and chests, the pale garden, resin, tuff, cinnabar and sulfur blocks, wool and concrete stairs and slabs, shelves, the vault, the trial spawner and more. New mobs include the armadillo, breeze, creaking, happy ghast, copper golem, nautilus, sulfur cube, bogged and parched, plus cold and warm cows, pigs and chickens and every wolf breed. Projects made with the older 1.20.2 blocks still open.
+- **Built on Mine-imator 2.1, the anniversary update.** Everything 2.1 added is in Phoenix: the build tool, which places and removes single blocks in the viewport like playing Minecraft (<kbd>B</kbd>, and <kbd>F</kbd> for first person); schematics (`.schem`, `.schematic` and `.litematic`, with trees and buildings included); the Quick, Standard and Realistic renderers, with Performance, Balanced and Extreme presets; the new workbench (<kbd>Tab</kbd>) with a Project tab; more camera effects; a resource pack per project; and the Classic theme. Shader packs, the block grid, copy and paste and the rest of Phoenix work alongside all of it.
+- **Newer Minecraft blocks and mobs.** Blocks, items and mobs go up to Minecraft 26.4: snow bricks, brittle ice, icicles, ice crystals, cushions, chiseled soulshale, copper golem statues, pale oak and poplar woods, copper doors, trapdoors, bulbs, grates, lanterns, chains, bars and chests, the pale garden, resin, tuff, cinnabar and sulfur blocks, wool and concrete stairs and slabs, shelves, the vault, the trial spawner and more. New mobs include the armadillo, breeze, creaking, happy ghast, copper golem, nautilus, sulfur cube, bogged and parched, plus cold and warm cows, pigs and chickens and every wolf breed. Projects made with older blocks, back to 1.20.2, still open.
 - **Blockbench models.** Import a `.bbmodel` file with **File › Import Blockbench model…**, the **Import from Blockbench** button on the workbench's Model page, or by dragging it onto the window. Groups become parts you can pose, each turning around its Blockbench pivot, and cubes keep their rotation and inflate. Models that use Minecraft's skin layout keep their texture; models with a picture per face get a texture laid out for Mine-imator. Mesh shapes and Blockbench animations are left out.
 - **Browse blocks and items like the creative inventory.** **Browse blocks** and **Browse items** in the workbench open a window with Minecraft's creative tabs (building blocks, colored blocks, natural blocks and the rest) and a picture of every block and item. Hover for the name, click to use it.
 - **Search that forgives typos.** Searching for "lantren" finds lanterns and "dimond" finds diamond. Smart search also finds things that mean something close: "hay" brings up the hay bale, "lamp" the redstone lamp and lanterns, "rock" stone. It's a small word table (about 8 MB) that ships with the app and runs on your PC, so it never goes online. The other search boxes in the app forgive typos too when nothing matches exactly.
@@ -103,6 +107,22 @@ New to Mine-imator, or stuck? The [Phoenix Guide](https://mineimator-phoenix.up.
 Newest first. This list is updated automatically with every release.
 
 <!-- WHATSNEW:START -->
+
+### Build 2: The anniversary update (2026-12-20)
+
+**Adds**
+- Built on Mine-imator 2.1, the anniversary update, with everything Phoenix already had
+- The build tool: press B to place blocks one by one in the viewport, like playing Minecraft, and F to build in first person
+- Schematics: open .schem, .schematic and .litematic files, with trees and buildings to start from
+- Three renderers: Quick, Standard and Realistic, with Performance, Balanced and Extreme presets. F5 turns Realistic on and off
+- Minecraft 26.4: snow bricks, brittle ice, icicles, ice crystals, cushions, chiseled soulshale, copper golem statues, and geyser and noxious gas particles
+- A new workbench: Tab opens it, every kind of object has its own tab, and the Project tab shows what's already in your project
+- Camera effects: fade, camera shake, depth of field, bloom, lens dirt, film grain, vignette, chromatic aberration, distort, light management and color correction
+- Camera effects go on the timeline as clips, like shader clips: drag them to where they should show, and stack different effects at once
+- A resource pack for each project, picked in Project properties
+- A Classic theme next to Light, Dark and Darker, and options for a compact timeline list and a fullscreen home screen
+- The Export menu has Export image and Export movie
+- The block grid is now on K, because Q switches the transform space
 
 ### Build 1: First release (2026-12-16)
 
